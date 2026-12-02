@@ -127,6 +127,31 @@ footer { border-top: 1px solid var(--rule); min-height: 67px; color: var(--muted
 .about-spark { width: 36px; height: 36px; }
 .about-copy { max-width: 580px; font-size: 1.09rem; }
 .about-copy p + p { margin-top: .6rem; color: var(--muted); }
+.achievements { padding: 0 var(--gutter) clamp(42px, 5.3vw, 75px); }
+.achievement-list {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+  padding: 0; margin: 0; list-style: none;
+}
+.achievement-list li {
+  padding: clamp(18px, 2.6vw, 34px); border: 1px solid var(--rule); border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.achievement-list h3 { font-size: clamp(1.1rem, 1.65vw, 1.36rem); line-height: 1.35; letter-spacing: -.02em; }
+.achievement-list .folio-label { margin-bottom: .65rem; }
+.achievement-list h3 + p { margin-top: .6rem; color: var(--muted); }
+.achievement-list .achievement-highlight {
+  display: flex; grid-column: 1 / -1; align-items: center; justify-content: space-between;
+  gap: 20px; background: color-mix(in srgb, var(--accent-ink) 8%, var(--paper));
+}
+.achievement-highlight h3 { font-size: clamp(1.6rem, 3.1vw, 2.5rem); line-height: 1.05; letter-spacing: -.048em; }
+.achievement-highlight svg { flex: 0 0 auto; width: clamp(31px, 5vw, 56px); color: var(--accent-ink); }
+.learning {
+  margin: 0 var(--gutter) clamp(40px, 5vw, 64px);
+  padding: clamp(20px, 3.6vw, 46px); border: 1px solid var(--rule); border-radius: 10px;
+  background: color-mix(in srgb, var(--ink) 3%, var(--paper));
+}
+.learning h2 { font-size: clamp(1.9rem, 3.3vw, 2.85rem); }
+.learning p { max-width: 60ch; margin-top: .8rem; color: var(--muted); }
 .skills { margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
 .skills h3 { font-size: 1rem; font-weight: 650; }
 .skill-list { display: flex; flex-wrap: wrap; gap: .45rem; margin: .65rem 0 0; padding: 0; list-style: none; }
@@ -169,8 +194,13 @@ footer { border-top: 1px solid var(--rule); min-height: 67px; color: var(--muted
   .about-copy { font-size: 1rem; }
   .hero-links { margin-top: 18px; gap: 4px 17px; }
 }
+@media (max-width: 520px) {
+  .achievement-list { grid-template-columns: 1fr; }
+  .masthead { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 2px; padding-block: 12px 4px; }
+  .masthead-end { justify-content: space-between; }
+  .masthead nav { flex-wrap: wrap; column-gap: clamp(9px, 3vw, 16px); }
+}
 @media (max-width: 390px) {
-  .masthead { flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; padding-block: 5px; }
   .masthead-end, nav { gap: 8px; }
   .wordmark { font-size: .88rem; }
   nav a { font-size: .82rem; }
