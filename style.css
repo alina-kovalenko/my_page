@@ -127,6 +127,10 @@ footer { border-top: 1px solid var(--rule); min-height: 67px; color: var(--muted
 .about-spark { width: 36px; height: 36px; }
 .about-copy { max-width: 580px; font-size: 1.09rem; }
 .about-copy p + p { margin-top: .6rem; color: var(--muted); }
+.skills { margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+.skills h3 { font-size: 1rem; font-weight: 650; }
+.skill-list { display: flex; flex-wrap: wrap; gap: .45rem; margin: .65rem 0 0; padding: 0; list-style: none; }
+.skill-list li { padding: .32rem .65rem; border: 1px solid var(--rule); border-radius: 6px; color: var(--accent-ink); font: .875rem/1.35 var(--mono); }
 [data-theme="dark"] .about-spark { filter: brightness(2.3); }
 .footer-brand { font-size: .88rem; }
 .footer-brand svg { width: 21px; height: 21px; color: var(--accent-ink); }
